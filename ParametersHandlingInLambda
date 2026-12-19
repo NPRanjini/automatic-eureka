@@ -1,0 +1,21 @@
+#include <iostream>
+using namespace std;
+
+int main(void){
+    // lambda function with parameters
+    auto lambdaAdd = [] (int input1, int input2){
+        return (input1 + input2);
+    };
+
+    //lambda function with to print 
+    auto info = [](int sum){
+        cout << "Here is the sum " << sum << endl;
+    };
+
+    //call lambda functions
+    info(lambdaAdd(16,4));
+    
+    //call lambda functions
+    info(lambdaAdd(9,4));
+    return 0;
+}
