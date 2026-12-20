@@ -1,0 +1,19 @@
+#include <iostream>
+#include <functional>  // std::function defined here
+using namespace std;
+
+int main(void){
+
+    // Lambda function to print a value
+    auto info = [](int sum) {
+        cout << "Here is the sum " << sum << endl;
+    };
+
+    //  pass a lambda function as an argument
+    auto lambdaAdd = [](int input1, int input2, function<void(int)> info) {
+        info(input1 + input2);
+    };
+
+    lambdaAdd(1, 2, info);
+    return 0;
+}
